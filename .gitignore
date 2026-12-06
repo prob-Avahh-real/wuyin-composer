@@ -12,17 +12,3 @@ ios/App/Pods/
 ios/App/build/
 .idea/
 .vscode/
-# Publish hygiene & bloat exclusions
-.env
-.env.*
-!.env.example
-.build/
-DerivedData/
-.gradle/
-android/local.properties
-__pycache__/
-.venv/
-coverage/
-*.apk
-*.aab
-*.ipa

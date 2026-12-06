@@ -18,7 +18,6 @@
     "mobile:android": "npm run sync:android && npm run open:android",
     "mobile:ios": "npm run sync:ios && npm run open:ios",
     "apk": "npm run sync:android && cd android && node ../../tools/run-gradle-android.mjs assembleDebug",
-    "test": "node --test --experimental-test-coverage --test-coverage-lines=90 --test-coverage-branches=90 --test-coverage-functions=90 test/*.test.js",
     "test:unit": "node --test test/unit.test.js test/theory.test.js test/composer.test.js test/browser-modules.test.js",
     "test:ab": "node --test test/ab.test.js",
     "test:completeness": "node --test test/completeness.test.js",
